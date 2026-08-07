@@ -1,0 +1,8 @@
+id = "ceylon-snippets"
+name = "Ceylon Snippets"
+version = "0.0.1"
+schema_version = 1
+authors = ["Wildfirebill"]
+description = "Snippets for Ceylon."
+repository = "https://github.com/example/ceylon-snippets"
+snippets = ['./snippets/ceylon.json']
